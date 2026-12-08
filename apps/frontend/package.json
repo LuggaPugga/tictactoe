@@ -35,7 +35,7 @@
 		"@tanstack/devtools-vite": "^0.8.0",
 		"typescript": "^5.9.3",
 		"vite": "8.4.2",
-		"vite-plugin-lucide-preprocess": "^1.4.6",
+		"vite-plugin-lucide-preprocess": "^2.0.0",
 		"vite-plugin-solid": "^2.11.10"
 	}
 }
